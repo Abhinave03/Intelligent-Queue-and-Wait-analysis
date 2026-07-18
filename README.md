@@ -1,4 +1,5 @@
-# ⚡ QueueX
+# QueueX
+
 
 ### AI-Powered Queue Monitoring & Operational Intelligence
 
@@ -83,5 +84,3 @@ Frontend runs at: `http://localhost:3000`
 | Resolution | Fixed | **Normalized coordinates** — works with any resolution |
 | Multiple Queues | Manual setup | **Automatic** — DBSCAN finds N clusters |
 
-## 👥 Team
-Built for the **Intelligent Queue Monitoring** Hackathon
