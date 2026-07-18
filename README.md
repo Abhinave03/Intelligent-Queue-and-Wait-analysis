@@ -1,13 +1,12 @@
 # QueueX
 
-
 ### AI-Powered Queue Monitoring & Operational Intelligence
 
 > _"Physical spaces lose millions in revenue and customer trust due to unmanaged queues. QueueX transforms surveillance footage into real-time operational intelligence — no hardcoded configuration, no manual setup."_
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Backend (Python)
 ```bash
@@ -32,7 +31,7 @@ Frontend runs at: `http://localhost:3000`
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 [Judge's Video File]
@@ -61,7 +60,7 @@ Frontend runs at: `http://localhost:3000`
                              └───────────────────────┘
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |-----------|-----------|
@@ -74,7 +73,7 @@ Frontend runs at: `http://localhost:3000`
 | Charts | **Recharts** |
 | Video Rendering | HTML5 Canvas (60fps overlay) |
 
-## 💡 What Makes QueueX Different
+## What Makes QueueX Different
 
 | Feature | Other Teams | QueueX |
 |---------|------------|-----------|
@@ -83,4 +82,3 @@ Frontend runs at: `http://localhost:3000`
 | Video Rendering | Server-side OpenCV | **Canvas overlay** — 60fps, zero lag |
 | Resolution | Fixed | **Normalized coordinates** — works with any resolution |
 | Multiple Queues | Manual setup | **Automatic** — DBSCAN finds N clusters |
-
