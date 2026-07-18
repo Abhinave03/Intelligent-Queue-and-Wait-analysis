@@ -1,0 +1,32 @@
+# Node & Frontend
+node_modules/
+.next/
+out/
+build/
+*.log
+.env.local
+.env*.local
+
+# Python & Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+backend/static/*
+!backend/static/.gitkeep
+backend/waiting_times.txt
+
+# Large Model Weights (exceeds GitHub 100MB limit; auto-downloaded by Ultralytics)
+*.pt
+*.onnx
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
